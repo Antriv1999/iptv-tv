@@ -1,0 +1,2 @@
+-keep class com.antriv.futboltv.ActividadPrincipal { *; }
+-keep class com.antriv.futboltv.ActividadReproductor { *; }

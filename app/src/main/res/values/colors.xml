@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="fondo_oscuro">#0B0F17</color>
+    <color name="panel_superficie">#131A26</color>
+    <color name="panel_borde">#22FFFFFF</color>
+    <color name="acento_verde">#1F9D55</color>
+    <color name="acento_verde_brillo">#34D399</color>
+    <color name="item_normal">#10FFFFFF</color>
+    <color name="item_enfocado">#24FFFFFF</color>
+    <color name="pestana_activa">#1F9D55</color>
+    <color name="texto_principal">#F8FAFC</color>
+    <color name="texto_secundario">#94A3B8</color>
+    <color name="texto_destacado">#34D399</color>
+    <color name="hud_fondo">#B80B0F17</color>
+</resources>

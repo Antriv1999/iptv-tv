@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nombre_aplicacion">Futbol</string>
+    <string name="pestana_favoritos">Favoritos</string>
+    <string name="pestana_live">LIVE</string>
+    <string name="pestana_peliculas">Peliculas</string>
+    <string name="pestana_series">Series</string>
+    <string name="pestana_ajustes">Ajustes</string>
+    <string name="boton_buscar">Buscar</string>
+
+    <string name="estado_conectando">Conectando...</string>
+    <string name="estado_sin_sesion">Sin sesion · Abre Ajustes o importa desde tu PC</string>
+    <string name="estado_error_login">No se pudo iniciar sesion. Revisa las credenciales.</string>
+    <string name="estado_cargando">Cargando...</string>
+
+    <string name="pista_favoritos">OK para reproducir · Manten OK o Menu para quitar de Favoritos</string>
+    <string name="pista_catalogo">OK para abrir · Manten OK o Menu para Favoritos</string>
+    <string name="sin_favoritos">Todavia no tienes favoritos. Manten OK sobre un canal o pelicula en LIVE/Peliculas.</string>
+</resources>

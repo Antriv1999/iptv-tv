@@ -1,0 +1,20 @@
+# Compilacion Gradle y Android
+.gradle/
+build/
+app/build/
+local.properties
+*.apk
+*.aab
+*.dex
+*.class
+
+# Credenciales o datos locales (nunca subir a git)
+*.ini
+favoritos.json
+.env
+
+# IDEs y temporales
+.idea/
+*.iml
+.vscode/
+*.log
