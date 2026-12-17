@@ -7,7 +7,7 @@ $ErrorActionPreference = "Stop"
 
 $raiz = Split-Path -Parent $PSScriptRoot
 if ([string]::IsNullOrWhiteSpace($CarpetaHerramientas)) {
-    $CarpetaHerramientas = Join-Path (Split-Path -Parent $raiz) "firestick-tvos-launcher\.tools"
+    $CarpetaHerramientas = Join-Path (Split-Path -Parent $raiz) "menu-minimalista-tv\.tools"
 }
 
 $env:JAVA_HOME = Join-Path $CarpetaHerramientas "jdk"

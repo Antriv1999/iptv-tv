@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "firestick-iptv-player"
+rootProject.name = "iptv-tv"
 include(":app")

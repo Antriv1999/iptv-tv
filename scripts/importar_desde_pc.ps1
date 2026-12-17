@@ -11,10 +11,10 @@ $raiz = Split-Path -Parent $PSScriptRoot
 $carpetaProyectos = Split-Path -Parent $raiz
 
 if ([string]::IsNullOrWhiteSpace($CarpetaPcIptv)) {
-    $CarpetaPcIptv = Join-Path $carpetaProyectos "iptv-player\IPTV"
+    $CarpetaPcIptv = Join-Path $carpetaProyectos "iptv-desktop\IPTV"
 }
 if ([string]::IsNullOrWhiteSpace($RutaAdb)) {
-    $RutaAdb = Join-Path $carpetaProyectos "firestick-tvos-launcher\.tools\android-sdk\platform-tools\adb.exe"
+    $RutaAdb = Join-Path $carpetaProyectos "menu-minimalista-tv\.tools\android-sdk\platform-tools\adb.exe"
 }
 
 $carpetaDestino = "/sdcard/Android/data/com.antriv.futboltv/files"

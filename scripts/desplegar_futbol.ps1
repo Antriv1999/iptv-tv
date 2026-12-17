@@ -10,7 +10,7 @@ $raiz = Split-Path -Parent $PSScriptRoot
 $ipObjetivo = if (-not [string]::IsNullOrWhiteSpace($IpDispositivo)) { $IpDispositivo } else { $IpFireStick }
 
 if ([string]::IsNullOrWhiteSpace($RutaAdb)) {
-    $RutaAdb = Join-Path (Split-Path -Parent $raiz) "firestick-tvos-launcher\.tools\android-sdk\platform-tools\adb.exe"
+    $RutaAdb = Join-Path (Split-Path -Parent $raiz) "menu-minimalista-tv\.tools\android-sdk\platform-tools\adb.exe"
 }
 $apk = Join-Path $raiz "app\build\outputs\apk\release\app-release.apk"
 
